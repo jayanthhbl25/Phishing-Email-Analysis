@@ -1,0 +1,50 @@
+# PHISHING EMAIL INVESTIGATION
+
+**Sample File:** sample-1.eml
+
+### 1. EMAIL DETAILS
+
+- **Sender Name:** BANCO DO BRADESCO LIVELO
+- **Sender Email:** banco.bradesco@atendimento.com.br
+- **Recipient:** phishing@pot
+- **Subject:** CLIENTE PRIME - BRADESCO LIVELO: Seu cartão tem 92.990 pontos LIVELO expirando hoje!
+- **Date:** 19 September 2023
+- **Reply-To:** Not found
+- **Return-Path:** root@ubuntu-s-1vcpu-1gb-35gb-intel-sfo3-06
+- **Sending IP:** 137.184.34.4
+
+### 2. EMAIL AUTHENTICATION
+
+- **SPF:** temperror (DNS timeout)
+- **DKIM:** none (no DKIM signature found)
+- **DMARC:** temperror
+- **Composite Authentication:** fail
+
+### 3. SUSPICIOUS INDICATORS
+
+1. The sender claims to represent Banco Bradesco Livelo.
+2. The Return-Path differs from the displayed sender address.
+3. The email creates urgency by warning that reward points will expire today.
+4. It contains a suspicious URL: https://blog1seguimentmydomaine2bra.me/
+5. It encourages the recipient to redeem points immediately.
+6. No DKIM signature was found.
+7. Composite email authentication failed.
+
+### 4. INITIAL ASSESSMENT
+
+The email contains multiple suspicious indicators and should be treated as a potential phishing email. The sender's identity and the redemption link should be independently verified. Do not click the suspicious link.
+
+### 5. CONCLUSION
+
+The email uses urgency and a reward-points offer to encourage the recipient to visit an unverified website. Further investigation of the URL and sender infrastructure is required.
+
+### 6. VIRUSTOTAL URL ANALYSIS
+
+- **Tool Used:** VirusTotal
+- **URL Tested:** https://blog1seguimentmydomaine2bra.me/
+- **Detection Result:** 0 out of 93 security vendors flagged the URL as malicious.
+- **First Submission:** 19 September 2023
+- **Last Submission:** 11 December 2026
+- **Last Analysis:** 11 December 2026
+
+**Observation:** No security vendor flagged the URL as malicious in this scan. However, this does not guarantee that the URL is safe. It remains suspicious due to its use in an email containing multiple phishing indicators.
